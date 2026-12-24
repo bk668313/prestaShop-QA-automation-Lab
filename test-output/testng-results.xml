@@ -2,15 +2,15 @@
 <testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2026-12-24T16:07:46 IST" name="PHPTravels Test Suite" finished-at="2026-12-24T16:08:21 IST" duration-ms="34417">
+  <suite started-at="2026-12-24T16:26:58 IST" name="PHPTravels Test Suite" finished-at="2026-12-24T16:29:10 IST" duration-ms="132178">
     <groups>
       <group name="Regression">
-        <method signature="ElectronicFilter_TC002.verifyfilter()[pri:0, instance:testCases.ElectronicFilter_TC002@681a8b4e]" name="verifyfilter" class="testCases.ElectronicFilter_TC002"/>
+        <method signature="EfilterPrice_TC003.verifyfilterByPrice()[pri:0, instance:testCases.EfilterPrice_TC003@681a8b4e]" name="verifyfilterByPrice" class="testCases.EfilterPrice_TC003"/>
       </group> <!-- Regression -->
     </groups>
-    <test started-at="2026-12-24T16:07:46 IST" name="chromeTest" finished-at="2026-12-24T16:08:21 IST" duration-ms="34417">
-      <class name="testCases.ElectronicFilter_TC002">
-        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:testCases.ElectronicFilter_TC002@681a8b4e]" started-at="2026-12-24T16:07:48 IST" name="setup" finished-at="2026-12-24T16:08:06 IST" duration-ms="17299" status="PASS">
+    <test started-at="2026-12-24T16:26:58 IST" name="chromeTest" finished-at="2026-12-24T16:29:10 IST" duration-ms="132178">
+      <class name="testCases.EfilterPrice_TC003">
+        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:testCases.EfilterPrice_TC003@681a8b4e]" started-at="2026-12-24T16:26:59 IST" name="setup" finished-at="2026-12-24T16:28:53 IST" duration-ms="113142" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -26,11 +26,11 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setup -->
-        <test-method signature="verifyfilter()[pri:0, instance:testCases.ElectronicFilter_TC002@681a8b4e]" started-at="2026-12-24T16:08:06 IST" name="verifyfilter" finished-at="2026-12-24T16:08:20 IST" duration-ms="14680" status="PASS">
+        <test-method signature="verifyfilterByPrice()[pri:0, instance:testCases.EfilterPrice_TC003@681a8b4e]" started-at="2026-12-24T16:28:53 IST" name="verifyfilterByPrice" finished-at="2026-12-24T16:29:10 IST" duration-ms="16879" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- verifyfilter -->
-      </class> <!-- testCases.ElectronicFilter_TC002 -->
+        </test-method> <!-- verifyfilterByPrice -->
+      </class> <!-- testCases.EfilterPrice_TC003 -->
     </test> <!-- chromeTest -->
   </suite> <!-- PHPTravels Test Suite -->
 </testng-results>
