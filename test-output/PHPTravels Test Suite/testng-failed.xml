@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [PHPTravels Test Suite]" guice-stage="DEVELOPMENT">
+  <listeners>
+    <listener class-name="Utilities.ExtentListener"/>
+  </listeners>
+  <test thread-count="5" parallel="tests" name="chromeTest(failed)">
+    <parameter name="os" value="window"/>
+    <parameter name="browser" value="chrome"/>
+    <groups>
+      <run>
+        <include name="Sanity"/>
+        <include name="Regression"/>
+      </run>
+    </groups>
+    <classes>
+      <class name="testCases.Registration_TC001">
+        <methods>
+          <include name="tearDown"/>
+          <include name="setup"/>
+          <include name="verify_Register"/>
+        </methods>
+      </class> <!-- testCases.Registration_TC001 -->
+    </classes>
+  </test> <!-- chromeTest(failed) -->
+</suite> <!-- Failed suite [PHPTravels Test Suite] -->

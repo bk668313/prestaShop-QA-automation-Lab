@@ -1,0 +1,14 @@
+2026-12-23 19:49:41 [main] INFO  testCases.Login_TC001 - ***** Starting Test Execution *****
+2026-12-23 19:52:28 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\Dell\Documents\PHP_Travels\testng.xml"
+2026-12-23 19:52:30 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\Dell\Documents\PHP_Travels\testng.xml
+
+2026-12-23 19:52:33 [main] INFO  testCases.Login_TC001 - ***** Starting Test Execution *****
+2026-12-23 19:53:17 [main] INFO  testCases.Login_TC001 - Browser launched successfully
+2026-12-23 19:53:17 [main] INFO  testCases.Login_TC001 - Application URL opened successfully
+2026-12-23 19:53:17 [main] INFO  testCases.Login_TC001 - Browser launched successfully
+2026-12-23 19:53:17 [main] INFO  testCases.Login_TC001 - Application URL opened successfully
+2026-12-23 19:53:17 [main] INFO  testCases.Login_TC001 - ***** Starting Valid Login Test *****
+2026-12-23 19:53:18 [main] INFO  testCases.Login_TC001 - ***** Starting Valid Login Test *****
+2026-12-23 19:54:30 [main] INFO  testCases.Login_TC001 - Closing browser
+2026-12-23 19:54:37 [main] INFO  testCases.Login_TC001 - Closing browser
