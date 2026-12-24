@@ -57,8 +57,8 @@ public class ExtentListener extends BaseClass implements ITestListener  {
     public void onFinish(ITestContext context) {
         extent.flush();  // generates the HTML report
         
-        /*
-        String pathOfExtentReport = System.getProperty("user.dir") + "/reports/" + ExtentReportUtility.reportName;
+        
+        String pathOfExtentReport = System.getProperty("user.dir") + "/Reports/" + ExtentReportUtility.reportName;
         File extentReport = new File(pathOfExtentReport);
 
         try {
@@ -66,7 +66,7 @@ public class ExtentListener extends BaseClass implements ITestListener  {
         } catch (IOException e) {
             e.printStackTrace();
         }
-        */
+        
     }
     }
 

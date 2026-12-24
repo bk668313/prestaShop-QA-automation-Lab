@@ -14,7 +14,18 @@ public class HomePage extends BasePage {
     public HomePage(WebDriver driver) {
         super(driver);
     }
-
+    
+    By shopnow=By.xpath("//a[@title='Shop Electronics']");
+    
+    
+    
+    public void clickShopnow()
+    {
+    	driver.findElement(shopnow).click();
+    }
+    
+    
+    
     
     
 }
