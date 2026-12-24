@@ -11,7 +11,7 @@
   </groups>
   
   <listeners>
-<listener class-name="Utilities.ExtentListener"/>
+<listener class-name="Utilities.ExtentReportManager"/>
 
 </listeners>
 
@@ -22,7 +22,8 @@
   
   
     <classes>
-          <class name="testCases.Registration_TC001"/>
+         <!-- <class name="testCases.Login_TC001"/>-->
+          <class name="testCases.ElectronicFilter_TC002"/> 
 	     
       
     </classes>

@@ -15,6 +15,7 @@
   
     <classes>
        <class name="testCases.Login_TC001"/> 
+       <class name="testCases.ElectronicFilter_TC002"/> 
      
     </classes>
   </test> 

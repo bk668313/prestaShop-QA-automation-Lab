@@ -12,3 +12,67 @@
 2026-12-23 19:53:18 [main] INFO  testCases.Login_TC001 - ***** Starting Valid Login Test *****
 2026-12-23 19:54:30 [main] INFO  testCases.Login_TC001 - Closing browser
 2026-12-23 19:54:37 [main] INFO  testCases.Login_TC001 - Closing browser
+2026-12-24 15:21:05 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\Dell\Documents\PHP_Travels\Grouping.xml"
+2026-12-24 15:21:07 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\Dell\Documents\PHP_Travels\Grouping.xml
+
+2026-12-24 15:21:08 [main] INFO  testCases.ElectronicFilter_TC002 - ***** Starting Test Execution *****
+2026-12-24 15:21:52 [main] INFO  testCases.ElectronicFilter_TC002 - Browser launched successfully
+2026-12-24 15:21:52 [main] INFO  testCases.ElectronicFilter_TC002 - Application URL opened successfully
+2026-12-24 15:21:52 [main] INFO  testCases.ElectronicFilter_TC002 - ***** Starting ElectronicFilter_TC002 *****
+2026-12-24 15:23:05 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\Dell\Documents\PHP_Travels\Grouping.xml"
+2026-12-24 15:23:06 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\Dell\Documents\PHP_Travels\Grouping.xml
+
+2026-12-24 15:23:07 [main] INFO  testCases.ElectronicFilter_TC002 - ***** Starting Test Execution *****
+2026-12-24 15:23:20 [main] INFO  testCases.ElectronicFilter_TC002 - Browser launched successfully
+2026-12-24 15:23:20 [main] INFO  testCases.ElectronicFilter_TC002 - Application URL opened successfully
+2026-12-24 15:23:20 [main] INFO  testCases.ElectronicFilter_TC002 - ***** Starting ElectronicFilter_TC002 *****
+2026-12-24 15:28:42 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\Dell\Documents\PHP_Travels\Grouping.xml"
+2026-12-24 15:28:44 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\Dell\Documents\PHP_Travels\Grouping.xml
+
+2026-12-24 15:28:46 [main] INFO  testCases.ElectronicFilter_TC002 - ***** Starting Test Execution *****
+2026-12-24 15:29:05 [main] INFO  testCases.ElectronicFilter_TC002 - Browser launched successfully
+2026-12-24 15:29:05 [main] INFO  testCases.ElectronicFilter_TC002 - Application URL opened successfully
+2026-12-24 15:29:05 [main] INFO  testCases.ElectronicFilter_TC002 - ***** Starting ElectronicFilter_TC002 *****
+2026-12-24 15:32:53 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\Dell\Documents\PHP_Travels\Grouping.xml"
+2026-12-24 15:32:54 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\Dell\Documents\PHP_Travels\Grouping.xml
+
+2026-12-24 15:32:56 [main] INFO  testCases.ElectronicFilter_TC002 - ***** Starting Test Execution *****
+2026-12-24 15:33:12 [main] INFO  testCases.ElectronicFilter_TC002 - Browser launched successfully
+2026-12-24 15:33:12 [main] INFO  testCases.ElectronicFilter_TC002 - Application URL opened successfully
+2026-12-24 15:33:13 [main] INFO  testCases.ElectronicFilter_TC002 - ***** Starting ElectronicFilter_TC002 *****
+2026-12-24 15:36:42 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\Dell\Documents\PHP_Travels\Grouping.xml"
+2026-12-24 15:36:44 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\Dell\Documents\PHP_Travels\Grouping.xml
+
+2026-12-24 15:36:46 [main] INFO  testCases.ElectronicFilter_TC002 - ***** Starting Test Execution *****
+2026-12-24 15:36:59 [main] INFO  testCases.ElectronicFilter_TC002 - Browser launched successfully
+2026-12-24 15:36:59 [main] INFO  testCases.ElectronicFilter_TC002 - Application URL opened successfully
+2026-12-24 15:36:59 [main] INFO  testCases.ElectronicFilter_TC002 - ***** Starting ElectronicFilter_TC002 *****
+2026-12-24 15:45:11 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\Dell\Documents\PHP_Travels\Grouping.xml"
+2026-12-24 15:45:13 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\Dell\Documents\PHP_Travels\Grouping.xml
+
+2026-12-24 15:45:16 [main] INFO  testCases.ElectronicFilter_TC002 - ***** Starting Test Execution *****
+2026-12-24 15:45:33 [main] INFO  testCases.ElectronicFilter_TC002 - Browser launched successfully
+2026-12-24 15:45:33 [main] INFO  testCases.ElectronicFilter_TC002 - Application URL opened successfully
+2026-12-24 15:45:33 [main] INFO  testCases.ElectronicFilter_TC002 - ***** Starting ElectronicFilter_TC002 *****
+2026-12-24 16:00:15 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\Dell\Documents\PHP_Travels\Grouping.xml"
+2026-12-24 16:00:17 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\Dell\Documents\PHP_Travels\Grouping.xml
+
+2026-12-24 16:00:18 [main] INFO  testCases.ElectronicFilter_TC002 - ***** Starting Test Execution *****
+2026-12-24 16:00:54 [main] INFO  testCases.ElectronicFilter_TC002 - Browser launched successfully
+2026-12-24 16:00:54 [main] INFO  testCases.ElectronicFilter_TC002 - Application URL opened successfully
+2026-12-24 16:00:55 [main] INFO  testCases.ElectronicFilter_TC002 - ***** Starting ElectronicFilter_TC002 *****
+2026-12-24 16:07:44 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\Dell\Documents\PHP_Travels\Grouping.xml"
+2026-12-24 16:07:46 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\Dell\Documents\PHP_Travels\Grouping.xml
+
+2026-12-24 16:07:48 [main] INFO  testCases.ElectronicFilter_TC002 - ***** Starting Test Execution *****
+2026-12-24 16:08:06 [main] INFO  testCases.ElectronicFilter_TC002 - Browser launched successfully
+2026-12-24 16:08:06 [main] INFO  testCases.ElectronicFilter_TC002 - Application URL opened successfully
+2026-12-24 16:08:06 [main] INFO  testCases.ElectronicFilter_TC002 - ***** Starting ElectronicFilter_TC002 *****
