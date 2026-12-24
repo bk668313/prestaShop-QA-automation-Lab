@@ -76,3 +76,11 @@
 2026-12-24 16:08:06 [main] INFO  testCases.ElectronicFilter_TC002 - Browser launched successfully
 2026-12-24 16:08:06 [main] INFO  testCases.ElectronicFilter_TC002 - Application URL opened successfully
 2026-12-24 16:08:06 [main] INFO  testCases.ElectronicFilter_TC002 - ***** Starting ElectronicFilter_TC002 *****
+2026-12-24 16:26:56 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\Dell\Documents\PHP_Travels\Grouping.xml"
+2026-12-24 16:26:58 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\Dell\Documents\PHP_Travels\Grouping.xml
+
+2026-12-24 16:27:00 [main] INFO  testCases.EfilterPrice_TC003 - ***** Starting Test Execution *****
+2026-12-24 16:28:53 [main] INFO  testCases.EfilterPrice_TC003 - Browser launched successfully
+2026-12-24 16:28:53 [main] INFO  testCases.EfilterPrice_TC003 - Application URL opened successfully
+2026-12-24 16:28:53 [main] INFO  testCases.EfilterPrice_TC003 - ***** Starting EfilterPrice_TC003 *****
