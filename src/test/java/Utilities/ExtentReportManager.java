@@ -95,23 +95,26 @@ public class ExtentReportManager implements ITestListener {
 		test.log(Status.INFO, result.getThrowable().getMessage());
 	}
 		
-	public void onFinish(ITestResult result)
-	{
-		extent.flush();
-		
-		String pathOfExtentReport =System.getProperty("user.dir")+"\\Reports\\"+repName;
-		File extentReport = new File(pathOfExtentReport);
-		
-		try
-		{
-			Desktop.getDesktop().browse(extentReport.toURI());
-		}catch(IOException e)
-		
-		{
-		e.printStackTrace();
-		}
-		
+	@Override
+	public void onFinish(ITestContext context) {
+
+	    extent.flush();
+
+	    String pathOfExtentReport = System.getProperty("user.dir")
+	            + "\\Reports\\" + repName;
+
+	    File extentReport = new File(pathOfExtentReport);
+
+	    try {
+	        if (extentReport.exists()) {
+	            Desktop.getDesktop().browse(extentReport.toURI());
+	        } else {
+	            System.out.println("Report file not found: " + pathOfExtentReport);
+	        }
+	    }
+	    catch (IOException e) {
+	        e.printStackTrace();
+	    }
+	}
 		
 	}
-
-}

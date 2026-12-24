@@ -14,7 +14,10 @@
   
   
     <classes>
-       <class name="testCases.Login_TC001"/> 
+         <!--  <class name="testCases.Login_TC001"/>-->
+        <!--  <class name="testCases.ElectronicFilter_TC002"/>-->
+       <!--   <class name="testCases.EfilterPrice_TC003"/>-->
+          <class name="testCases.AddToCart_TC004"/>
      
     </classes>
   </test> 

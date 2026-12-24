@@ -12,3 +12,52 @@
 2026-12-23 19:53:18 [main] INFO  testCases.Login_TC001 - ***** Starting Valid Login Test *****
 2026-12-23 19:54:30 [main] INFO  testCases.Login_TC001 - Closing browser
 2026-12-23 19:54:37 [main] INFO  testCases.Login_TC001 - Closing browser
+2026-12-24 18:55:39 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\Dell\Documents\PHP_Travels\Grouping.xml"
+2026-12-24 18:55:41 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\Dell\Documents\PHP_Travels\Grouping.xml
+
+2026-12-24 18:59:31 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\Dell\Documents\PHP_Travels\Grouping.xml"
+2026-12-24 18:59:32 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\Dell\Documents\PHP_Travels\Grouping.xml
+
+2026-12-24 19:01:10 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\Dell\Documents\PHP_Travels\Grouping.xml"
+2026-12-24 19:01:12 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\Dell\Documents\PHP_Travels\Grouping.xml
+
+2026-12-24 19:04:54 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\Dell\Documents\PHP_Travels\Grouping.xml"
+2026-12-24 19:04:55 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\Dell\Documents\PHP_Travels\Grouping.xml
+
+2026-12-24 19:07:41 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\Dell\Documents\PHP_Travels\Grouping.xml"
+2026-12-24 19:07:43 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\Dell\Documents\PHP_Travels\Grouping.xml
+
+2026-12-24 19:11:42 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\Dell\Documents\PHP_Travels\Grouping.xml"
+2026-12-24 19:11:44 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\Dell\Documents\PHP_Travels\Grouping.xml
+
+2026-12-24 19:15:50 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\Dell\Documents\PHP_Travels\Grouping.xml"
+2026-12-24 19:15:52 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\Dell\Documents\PHP_Travels\Grouping.xml
+
+2026-12-24 19:15:53 [main] INFO  testCases.Login_TC001 - ***** Starting Test Execution *****
+2026-12-24 19:17:38 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\Dell\Documents\PHP_Travels\Grouping.xml"
+2026-12-24 19:17:39 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\Dell\Documents\PHP_Travels\Grouping.xml
+
+2026-12-24 19:17:41 [main] INFO  testCases.ElectronicFilter_TC002 - ***** Starting Test Execution *****
+2026-12-24 19:18:34 [main] INFO  testCases.Login_TC001 - Browser launched successfully
+2026-12-24 19:18:34 [main] INFO  testCases.Login_TC001 - Application URL opened successfully
+2026-12-24 19:18:34 [main] INFO  testCases.ElectronicFilter_TC002 - Browser launched successfully
+2026-12-24 19:18:34 [main] INFO  testCases.ElectronicFilter_TC002 - Application URL opened successfully
+2026-12-24 19:18:34 [main] INFO  testCases.Login_TC001 - ***** Starting Valid Login Test *****
+2026-12-24 19:18:35 [main] INFO  testCases.ElectronicFilter_TC002 - ***** Starting ElectronicFilter_TC002 *****
+2026-12-24 19:20:38 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\Dell\Documents\PHP_Travels\Grouping.xml"
+2026-12-24 19:20:41 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\Dell\Documents\PHP_Travels\Grouping.xml
+
+2026-12-24 19:20:43 [main] INFO  testCases.AddToCart_TC004 - ***** Starting Test Execution *****
+2026-12-24 19:21:06 [main] INFO  testCases.AddToCart_TC004 - Browser launched successfully
+2026-12-24 19:21:06 [main] INFO  testCases.AddToCart_TC004 - Application URL opened successfully
+2026-12-24 19:21:06 [main] INFO  testCases.AddToCart_TC004 - ***** Starting AddToCart_TC004 *****
+2026-12-24 19:21:54 [main] INFO  testCases.AddToCart_TC004 - ***** End AddToCart_TC004 *****

@@ -27,7 +27,7 @@ public class BaseClass {
     public Logger logger;
     public Properties p;
 
-    @BeforeClass
+    @BeforeClass(groups= {"sanity","Regression","Datadrivern"})
     @Parameters({"os", "browser"})
     public void setup(String os, String br) throws IOException {
 

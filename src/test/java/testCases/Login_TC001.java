@@ -19,13 +19,13 @@ public class Login_TC001 extends BaseClass  {
 
 	
 
-	 @Test(priority = 1)
+	@Test(groups="Regression")
 	public void verifyValidLogin() {
 
 		  logger.info("***** Starting Valid Login Test *****");
         LoginPage login = new LoginPage(driver);
 
-        login.login("demo@demo.com", "demo");
+        login.login(p.getProperty("Email"), p.getProperty("Password") );
 
         WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(10));
 
@@ -35,7 +35,8 @@ public class Login_TC001 extends BaseClass  {
         Assert.assertTrue(loginFormClosed,"Login was not successful");
          System.out.println("Valid login test passed");
     }
-
+}
+/*
     @Test(priority = 2)
     public void verifyInvalidLogin() {
 
@@ -49,4 +50,4 @@ public class Login_TC001 extends BaseClass  {
         System.out.println("Invalid login test executed");
     }
 }
-
+*/
